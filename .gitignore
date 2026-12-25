@@ -1,0 +1,12 @@
+.env.local
+public/cesiumStatic/
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Debug logs
+*.log
+npm-debug.log*

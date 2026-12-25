@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080d14" />
+    <meta name="description" content="FORECAST — Explore Earth and understand the atmosphere." />
+    <title>FORECAST — Earth Intelligence</title>
+  </head>
+
+  <body>
+    <main id="app">
+      <div id="cesiumContainer"></div>
+      <div
+        id="environmentContainer"
+        class="environment-container"
+        aria-hidden="true"
+        hidden
+      ></div>
+
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="FORECAST home">
+          <span class="brand-mark">F</span>
+          <span class="brand-name">FORECAST<span>.</span></span>
+        </a>
+
+        <div class="topbar-center">
+          <span class="live-indicator"></span>
+          <span>EARTH INTELLIGENCE</span>
+        </div>
+
+        <div class="topbar-right">
+          <span class="system-label">GLOBAL VIEW</span>
+          <span class="system-status">SYSTEM ONLINE</span>
+        </div>
+      </header>
+
+      <section class="intro-panel">
+        <p class="eyebrow">PLANETARY OBSERVATION</p>
+        <h1>Earth, in perspective.</h1>
+        <p class="intro-description">
+          Explore our planet through a living geographic interface.
+        </p>
+
+        
+<form id="location-search" class="search-form">
+  <input
+    id="location-input"
+    type="search"
+    placeholder="Search a city or location..."
+    autocomplete="off"
+    aria-label="Search for a location"
+    required
+  />
+
+  <button
+    type="button"
+    id="clear-search"
+    class="clear-search"
+    aria-label="Clear search"
+    title="Clear search"
+    hidden
+  >
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M6 6L18 18M18 6L6 18"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+      />
+    </svg>
+  </button>
+
+  <button type="submit" id="search-button" aria-label="Search">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <circle
+        cx="10.8"
+        cy="10.8"
+        r="6.8"
+        stroke="currentColor"
+        stroke-width="1.7"
+      />
+      <path
+        d="m16 16 4.2 4.2"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+      />
+    </svg>
+  </button>
+</form>
+
+        <div id="search-status" class="search-status" aria-live="polite"></div>
+        <div id="search-results" class="search-results"></div>
+      </section>
+
+            <aside
+        id="weather-panel"
+        class="weather-panel"
+        aria-live="polite"
+        hidden
+      ></aside>
+
+      <div id="loading" class="loading-screen">
+        <div class="loader"></div>
+        <p>INITIALIZING EARTH SYSTEMS</p>
+        <span>Connecting to satellite imagery...</span>
+      </div>
+
+      <div id="error-message" class="error-message" hidden></div>
+
+      <footer class="bottom-bar">
+        <span>WGS84 · 3D GLOBE</span>
+        <span id="coordinates">SELECT A LOCATION ON EARTH</span>
+        <span>FORECAST / 001</span>
+      </footer>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
